@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drizzlenewtbang.github.io/slay-the-spire-2-mod-manager/sitemap.xml

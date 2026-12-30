@@ -1,0 +1,15 @@
+slay-the-spire-2-mod-manager
+mod-manager
+slay-the-spire
+spire-2-mod
+saved-profiles
+quick-restore
+comparison-view
+backup-list
+search-filter
+export-list
+slay-the-spire-2
+slay-the-spire-2-windows
+slay-the-spire-2-tool
+slay-the-spire-2-save-editor
+slay-the-spire-2-config-editor
